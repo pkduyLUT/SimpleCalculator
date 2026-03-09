@@ -68,7 +68,7 @@ public class MainActivity extends AppCompatActivity {
             }
 
             // convert to a format that remove all redundant zero.
-            DecimalFormat format = new DecimalFormat("0.5###");
+            DecimalFormat format = new DecimalFormat("0.###");
             String formattedResult = format.format(result);
             textResult.setTextSize(20);
             textResult.setText("Result: " + formattedResult);
