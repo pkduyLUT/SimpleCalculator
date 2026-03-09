@@ -44,13 +44,7 @@ public class MainActivity extends AppCompatActivity {
         String StrNumber1 = inputFirstNumber.getText().toString().trim();
         String StrNumber2 = inputSecondNumber.getText().toString().trim();
 
-        // Check if user do not enter anything
-        if (StrNumber1.isEmpty() || StrNumber2.isEmpty()) {
-            Toast.makeText(this, "Invalid numbers. Please enter 2 numbers.", Toast.LENGTH_LONG).show();
-            return;
-        }
-
-        // try-except to catch if the user enter something like a text not number
+        // try-except to handle if the user enter something like a text not number
         try {
             // convert 2 number into double type
             double Number1 = Double.parseDouble(StrNumber1);
@@ -74,7 +68,7 @@ public class MainActivity extends AppCompatActivity {
             }
 
             // convert to a format that remove all redundant zero.
-            DecimalFormat format = new DecimalFormat("0.###");
+            DecimalFormat format = new DecimalFormat("0.5###");
             String formattedResult = format.format(result);
             textResult.setTextSize(20);
             textResult.setText("Result: " + formattedResult);
